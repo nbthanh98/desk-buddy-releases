@@ -8,6 +8,14 @@ Tải file `.dmg` mới nhất ở mục [Releases](https://github.com/nbthanh98
 
 Download the latest `.dmg` from [Releases](https://github.com/nbthanh98/desk-buddy-releases/releases/latest). Runs on macOS, Apple silicon and Intel.
 
+## Cài bằng Homebrew / Install with Homebrew
+
+```bash
+brew tap nbthanh98/desk-buddy
+brew trust nbthanh98/desk-buddy
+brew install --cask desk-buddy
+```
+
 ## Cài đặt
 
 1. Mở file `.dmg`, kéo Desk Buddy vào thư mục Applications.
