@@ -29,7 +29,7 @@ brew install --cask desk-buddy
 ## Linux (Ubuntu, Debian, x86_64)
 
 ```bash
-sudo apt install ./Desk-Buddy_0.1.0_amd64.deb
+sudo apt install ./Desk-Buddy_0.1.1_amd64.deb
 ```
 
 Hoặc tải file `.AppImage`, cho phép chạy (`chmod +x`) rồi mở; bản AppImage tự cập nhật. Để thú cưng gõ phím theo mọi app, chọn phiên "Ubuntu on Xorg" ở màn hình đăng nhập (trên Wayland nó chỉ thấy phím khi cửa sổ của nó đang được chọn).
