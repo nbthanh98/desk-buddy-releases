@@ -19,14 +19,12 @@ brew install --cask desk-buddy
 ## Cài đặt
 
 1. Mở file `.dmg`, kéo Desk Buddy vào thư mục Applications.
-2. Mở Desk Buddy. Bản này chưa được Apple kiểm tra, nên lần đầu macOS sẽ chặn. Bấm "Xong" (Done), rồi mở Cài đặt hệ thống → Quyền riêng tư & Bảo mật, kéo xuống và bấm "Vẫn mở" (Open Anyway), nhập mật khẩu máy. Việc này chỉ cần làm một lần.
-3. Cửa sổ hướng dẫn hiện ra: chọn thú cưng, rồi bấm "Mở Cài đặt" và bật công tắc Desk Buddy trong mục Theo dõi đầu vào (Input Monitoring) để thú cưng gõ phím cùng bạn.
+2. Mở Desk Buddy. Cửa sổ hướng dẫn hiện ra: chọn thú cưng, rồi bấm "Mở Cài đặt" và bật công tắc Desk Buddy trong mục Theo dõi đầu vào (Input Monitoring) để thú cưng gõ phím cùng bạn.
 
 ## Install
 
 1. Open the `.dmg` and drag Desk Buddy into Applications.
-2. Open Desk Buddy. This build is not notarized by Apple yet, so macOS blocks it the first time. Click "Done", then open System Settings → Privacy & Security, scroll down, click "Open Anyway" and enter your password. You do this only once.
-3. The setup window opens: pick your pet, click "Open Settings" and switch on Desk Buddy under Input Monitoring so the pet can type along with you.
+2. Open Desk Buddy. The setup window opens: pick your pet, click "Open Settings" and switch on Desk Buddy under Input Monitoring so the pet can type along with you.
 
 ## Linux (Ubuntu, Debian, x86_64)
 
